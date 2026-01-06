@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:ital,wght@0,200..800;1,200..800&family=Mitr&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    background-color: rgb(219, 245, 245);
+    font-family: "Mitr", sans-serif;;
+}
+.container{
+    margin: 100px auto;
+    width: 600px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+.name{
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+.first-row{
+    display: flex;
+    /* border: 1px solid red; */
+    width:600px;
+    justify-content: space-between;
+}
+.secound-row{
+    margin: 50px 0;
+    display: flex;
+    justify-content: space-between;
+ 
+}
+.third-row{
+    display: flex;
+    /* border: 1px solid red; */
+    width:600px;
+    justify-content: space-between;
+}
+.btn-slector{
+    position: relative;
+    width: 100px;
+    height: 70px;
+    padding: 20px;
+    font-size: 17px;
+}
+.input-number{
+    padding: 20px;
+    font-size: 17px;
+}
+
+#button-swap{
+    width: 100px;
+    border-radius: 10px;
+    font-size: 17px;
+    cursor: pointer;
+}
